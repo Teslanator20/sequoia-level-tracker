@@ -2,7 +2,7 @@
   "guild": "Sequoia",
   "unit": "xpPercent",
   "note": "Point appended only when level or xp changed. src=levelup means backfilled from level-up history (xp assumed 0); src=poll means observed directly.",
-  "updatedAt": "2026-11-29T05:30:40.238Z",
+  "updatedAt": "2026-11-29T05:35:22.764Z",
   "points": [
     {
       "ts": "2026-05-10T02:36:00.000Z",
@@ -15446,6 +15446,12 @@
       "ts": "2026-11-29T02:10:34.720Z",
       "level": 270,
       "xp": 57,
+      "src": "poll"
+    },
+    {
+      "ts": "2026-11-29T05:35:22.764Z",
+      "level": 270,
+      "xp": 58,
       "src": "poll"
     }
   ]
