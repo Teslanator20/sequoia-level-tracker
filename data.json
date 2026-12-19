@@ -1,8 +1,8 @@
 {
   "current": {
-    "level": 271,
-    "xpPercent": 100,
-    "updatedAt": "2026-12-19T01:25:29.130Z"
+    "level": 272,
+    "xpPercent": 0,
+    "updatedAt": "2026-12-19T01:30:55.731Z"
   },
   "history": [
     {
@@ -259,6 +259,11 @@
       "level": 271,
       "fromLevel": 270,
       "ts": "2026-12-06T03:25:21.527Z"
+    },
+    {
+      "level": 272,
+      "fromLevel": 271,
+      "ts": "2026-12-19T01:30:55.731Z"
     }
   ]
 }
